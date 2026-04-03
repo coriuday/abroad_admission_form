@@ -121,7 +121,7 @@ export default function AdmissionForm() {
           </svg>
         </div>
         <GraduationCap className="w-8 h-8 mx-auto mb-3 text-red-200" />
-        <h2 className="text-3xl font-bold tracking-tight mb-2">Admission Enquiry</h2>
+        <h2 className="text-3xl font-bold tracking-tight mb-2">Abroad Admission Enquiry</h2>
         <p className="text-red-100 max-w-md mx-auto">Take the first step towards your future. Fill out the form below and our team will get in touch with you.</p>
       </div>
 
